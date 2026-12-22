@@ -10,9 +10,9 @@ ABuilding::ABuilding()
 	PrimaryActorTick.bCanEverTick = true;
 	RootComponent = CreateDefaultSubobject<USceneComponent>(TEXT("Root"));
 
-	Walls = CreateDefaultSubobject<UInstanceStaticMeshComponent>(TEXT("Walls"));
-	OuterCorners = CreateDefaultSubobject<UInstanceStaticMeshComponent>(TEXT("OuterCorners"));
-	InnerCorners = CreateDefaultSubobject<UInstanceStaticMeshComponent>(TEXT("InnerCorners"));
+	Walls = CreateDefaultSubobject<UInstancedStaticMeshComponent>(TEXT("Walls"));
+	OuterCorners = CreateDefaultSubobject<UInstancedStaticMeshComponent>(TEXT("OuterCorners"));
+	InnerCorners = CreateDefaultSubobject<UInstancedStaticMeshComponent>(TEXT("InnerCorners"));
 
 	Walls->SetupAttachment(RootComponent);
 	OuterCorners->SetupAttachment(RootComponent);

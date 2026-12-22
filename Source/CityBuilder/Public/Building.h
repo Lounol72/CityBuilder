@@ -6,6 +6,8 @@
 #include "GameFramework/Actor.h"
 #include "Building.generated.h"
 
+class UInstancedStaticMeshComponent;
+
 UCLASS()
 class CITYBUILDER_API ABuilding : public AActor
 {
