@@ -1,0 +1,11 @@
+# Style utilisé dans Emacs : LLVM (2 espaces, 80 colonnes, accolade en fin de ligne).
+BasedOnStyle: LLVM
+
+# Unreal : le *.generated.h doit toujours rester le dernier #include.
+IncludeCategories:
+  - Regex: '\.generated\.h"$'
+    Priority: 100
+  - Regex: '^<'
+    Priority: 3
+  - Regex: '.*'
+    Priority: 1
